@@ -1,1 +1,21 @@
-Welcome to the Comms wiki!
+# Welcome to the Communications WG Wiki
+
+
+## Meetings
+
+Upcoming meetings are posted to the [HWO-GOMAP Public Calendar](https://calendar.google.com/calendar/u/0?cid=Y19jZTRjNzA4ZmFkNjYyYWJhMGM4ZWVmODRjZTI2MDZlNDRkNGY0NmE4MzczYWUzMTczOWZjMjhkZTNjZTljMWIxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20). 
+
+Meeting materials and notes are posted on the [Meetings](https://github.com/HWO-GOMAP-Working-Groups/Communications/wiki/Meetings) page.
+
+## Team
+
+Co-Chairs:
+* Travis Schirner, JPL
+* Amber Straughn, NASA GSFC
+
+Steering Committee:
+* TBD
+
+## Sub-Groups
+The Communications WG has no SGs at this time.
+
